@@ -1,4 +1,4 @@
-## Please view the User Stories page for a full outline of the features of this website. 
+## Please view the [User Stories page](https://github.com/poedude5229/BandFish/wiki/User-Stories) for a full outline of the features of this website. 
  - Users can view all products. (READ)
  - Authed users can create Products. This involves uploading mp3 files and a cover image for the collection they belong in. (CREATE)
  - Authed users can delete Products that belong to them. (DELETE)
