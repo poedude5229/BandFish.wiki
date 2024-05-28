@@ -1,3 +1,20 @@
+## Sign Up
+ - As an unregistered and unauthorized user, I want to be able to sign up for the website with the sign up form.
+   - I want to enter my username, email, password, select my role, and upload a banner and avatar on the sign up form.
+   - I should be logged in once the sign up form is successfully completed, so I can seamlessly access the site's functionality.
+ - When I enter invalid data on the sign up form,
+   - I would like the website to tell me what I did wrong on the signup form, keeping the form populated with my valid entries and displaying error messages where necessary. This way I can try again until I get the form right.
+
+## Log in
+ - As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
+ - When I'm on the /login page:
+   - I would like to be able to enter my email and password on a clearly laid out form.
+   - I would like the website to log me in upon successful completion of the lob-up form.
+So that I can seamlessly access the site's functionality
+When I enter invalid data on the log-up form:
+I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+So that I can try again without needing to refill forms I entered valid data into.
+
 ## 1. Products
  - A user, logged in or not, can view all the products available for sale. These are usually albums, or can be singles OR exclusive podcasts
  - A user that is logged in can upload their own product. They can create an album or a single track, uploading a cover image, an mp3 or a collection of them, and add relevant (meta)data for associated tracks.
