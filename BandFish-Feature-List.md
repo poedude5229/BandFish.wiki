@@ -21,7 +21,7 @@
  - Authed users can perform a checkout which is technically a DELETE action as doing so removes all the items from their cart, however this also UPDATES their profile page with products that they have "checked out" and CREATES entries in a join table
 
 
-## Wishlist
+### Wishlist
  - Authed users can view all the items in their wishlist (READ)
  - Authed users can add items to their wishlist (CREATE)
  - Authed users can delete items from their wishlist (DELETE). 
